@@ -1,0 +1,185 @@
+/* IMPORT FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url('../BACK.webp') no-repeat center center/cover;
+  color: white;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.6);
+}
+
+/* NAVIGATION */
+nav {
+  background: rgba(0,0,0,0.9);
+  position: sticky;
+  top: 0;
+}
+/* TEXT COLORS */
+h1, h2 {
+    color: #f39c12; /* gold/orange */
+  }
+  
+  h3 {
+    color: #f1eae9; /* red accent */
+  }
+  
+  h4 {
+    color: #00cec9; /* teal */
+  }
+  
+  p {
+    color: #ecf0f1; /* soft white */
+  }
+  
+  a {
+    color: #f39c12;
+  }
+  
+  a:hover {
+    color: #ffffff;
+  }
+  .highlight {
+    color: #f39c12;
+    font-weight: bold;
+  }
+  
+  .accent {
+    color: #00cec9;
+  }
+  
+  .dark-text {
+    color: #111;
+  }
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 15px;
+}
+
+nav ul li {
+  margin: 0 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #f39c12;
+}
+
+/* BANNER */
+.banner {
+  height: 100vh;
+  background: url('../images/banner.jpg') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* HERO TEXT */
+.hero-text {
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 70px;
+  letter-spacing: 6px;
+  color: #f39c12;
+}
+
+.hero-text p {
+  font-size: 22px;
+  margin: 15px 0;
+}
+
+.hero-text a {
+  background: black;
+  padding: 12px 30px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.hero-text a:hover {
+  background: #f39c12;
+}
+
+/* CONTENT */
+.container {
+  padding: 50px;
+  margin: 30px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 10px;
+}
+
+/* IMAGES */
+img {
+  width: 250px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+/* VIDEO */
+video {
+  width: 500px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgb(209, 16, 16);
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  video {
+    width: 100%;
+  }
+  .team {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+  }
+  
+  .team div {
+    text-align: center;
+  }
+  
+  .team img {
+    width: 200px;
+    border-radius: 50%;
+  }
+}
